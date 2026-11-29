@@ -17,7 +17,7 @@ style = "Regular"
 live_config_reload = true
 
 [terminal.shell]
-program = "/nix/store/377sxxyh0wy0r4r03l79sxqa6lgzq12n-zsh-5.9.1/bin/zsh"
+program = "/run/current-system/sw/bin/bash"
 
 [window]
 decorations = "Full"

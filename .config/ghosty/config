@@ -1,0 +1,9 @@
+theme = "mellow"
+
+keybind = ctrl+r=reload_config
+
+keybind = ctrl+up=new_slit:up
+keybind = ctrl+down=new_slit:down
+keybind = ctrl+left=new_slit:let
+keybind = ctrl+right=pnew_slit:right
+
