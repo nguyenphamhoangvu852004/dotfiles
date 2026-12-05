@@ -17,7 +17,7 @@ style = "Regular"
 live_config_reload = true
 
 [terminal.shell]
-program = "/run/current-system/sw/bin/bash"
+program = "/usr/bin/bash"
 
 [window]
 decorations = "Full"
