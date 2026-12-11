@@ -129,6 +129,7 @@ export JAVA_HOME="$HOME/.local/opt/jdk-21.0.12.1"
 export PATH="$JAVA_HOME/bin:$PATH"
 
 ######### ALIAS ################
+alias zalo='$(which zalo) --no-sandbox'
 
 alias rm='rm -I'        # prompt once before deleting 3+ files or recursively
 alias cp='cp -i'        # ask before overwriting
