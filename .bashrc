@@ -125,7 +125,7 @@ PS1='\[\e[1;36m\]\u\[\e[0m\]@\[\e[1;35m\]\h\[\e[0m\]:\[\e[1;34m\]\w\[\e[0m\]\[\e
 ######### EXPORT ##################
 export EDITOR=nvim
 export PATH="$HOME/.local/bin:$PATH"
-export JAVA_HOME="$HOME/.local/opt/jdk-21.0.12.1"
+export JAVA_HOME="/opt/jdk-21.0.12.1"
 export PATH="$JAVA_HOME/bin:$PATH"
 
 ######### ALIAS ################
