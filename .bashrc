@@ -136,7 +136,15 @@ alias cp='cp -i'        # ask before overwriting
 alias mv='mv -i'        # ask before overwriting
 alias mkdir='mkdir -pv' # create parents, print what was created
 alias eza='eza -l'      # show items with detail information
-alias cat='cat -n'      # show line numbers
+
+######## ls ########################
+# Enable color support for ls
+if [ -x /usr/bin/dircolors ]; then
+  test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)" || eval "$(dircolors -b)"
+  alias ls='ls --color=auto'
+  alias ll='ls -alhF --color=auto'
+  alias la='ls -A --color=auto'
+fi
 
 ######## OTHERS ###################
 eval "$(zoxide init bash)"
